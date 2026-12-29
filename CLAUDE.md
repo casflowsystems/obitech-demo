@@ -28,8 +28,8 @@ sample only — it does not belong to any real person or family.
    taglines, buttons, or calls to action.
 2. **No prices** of any kind, anywhere.
 3. **Never imply that CAS Flow hosts memorial content.** The real product's QR
-   code opens a page the *family* already has elsewhere (a memorial fund, a
-   charity, or a livestream). Do not add or suggest: a tribute page, photo
+   code opens a page the *family* already has elsewhere (a memorial fund or a
+   charity). Do not add or suggest: a tribute page, photo
    gallery, guestbook, condolence form, comment box, sign-up form, or a "hub"
    page listing several links.
 4. **Example cards are not links.** They must not be clickable and must not

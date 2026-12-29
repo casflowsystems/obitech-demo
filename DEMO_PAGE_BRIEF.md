@@ -31,16 +31,15 @@ Every visible word on the page is listed below. Nothing else may appear.
    `A Memorial Link, Shared with Love`
 
 3. **Intro paragraph:**
-   `This is a sample. On a real memorial program, this code opens the page the family chooses, so friends near and far can give, send support, or join the service from wherever they are.`
+   `This is a sample. On a real memorial program, this code opens the page the family chooses, so friends near and far can give or send support from wherever they are.`
 
-4. **Three example cards.** Each card shows the word `Example`, a title, and one
+4. **Two example cards.** Each card shows the word `Example`, a title, and one
    line of text:
 
    | # | Title | Text |
    |---|---|---|
    | 1 | `Memorial Fund` | `Contribute to a fund chosen by the family.` |
    | 2 | `Favorite Charity` | `Give to a cause that mattered to them, in their honor.` |
-   | 3 | `Service Livestream` | `Watch the service live, from anywhere.` |
 
 5. **Closing line:**
    `Ask your funeral director about adding a memorial code to your loved one's program.`
@@ -78,7 +77,7 @@ Use the brand tokens and fonts from `CLAUDE.md`.
 
 **Example cards**
 - Stacked vertically on phones (one per row, full column width). On screens
-  wider than about 720px they may sit in a row of three **only if** each card
+  wider than about 720px they may sit in a row of two **only if** each card
   stays comfortably readable; stacked is also fine at all sizes.
 - Card: background `--card`, 1px `--line` border, radius about 10px, padding
   about 20–24px, very soft shadow at most (for example
@@ -91,15 +90,13 @@ Use the brand tokens and fonts from `CLAUDE.md`.
     0.16em, color `--body`.
   - Title: Playfair Display 700, about 20–22px, color `--ink`.
   - Text: EB Garamond 400, about 18px, color `--body`.
-- Card text may be left-aligned or centered; pick one and use it for all three.
+- Card text may be left-aligned or centered; pick one and use it for both.
 
 **Icons** (simple outline style, hand-written SVG or copied inline from an
 openly licensed outline set such as Lucide, ISC license — never loaded from a CDN):
 1. Memorial Fund — an outlined **heart**.
 2. Favorite Charity — an outlined **open hand holding a small heart**, or a
    simple **ribbon**; choose whichever reads more clearly at 28–32px.
-3. Service Livestream — an outlined **screen or monitor with a small play
-   triangle** inside.
 
 **Closing line**
 - Centered, EB Garamond **italic**, about 19px, color `--body`.
